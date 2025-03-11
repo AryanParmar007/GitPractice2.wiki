@@ -1,0 +1,1 @@
+Github is a collaboration platform.
